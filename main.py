@@ -28,7 +28,7 @@ def main_menu():
         print("██╔══██╗██║░░██║██║░░██║██║╚██╔╝██║")
         print("██████╦╝╚█████╔╝╚█████╔╝██║░╚═╝░██║")
         print("╚═════╝░░╚════╝░░╚════╝░╚═╝░░░░░╚═╝\033[0m")
-        print("\n\033[1;32mWelcome to My Tools🎉 I am shadow-x \033[0m\n")
+        print("\n\033[1;32mWelcome to My Tools🎉 I am M-HOSSAIN \033[0m\n")
 
         print("\033[1;33m[1] SMS Booming")
         print("[2] Telegram Channel")
